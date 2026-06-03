@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixso HTML</title>
+  <link rel="stylesheet" href="css/font.css">
+  <script src="js/animation.js"></script>
+  <style>
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ol,ul,menu {
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+ol li::marker, ul li::before {
+  letter-spacing: 0;
+}
+
+.scroll-container > div {
+  width: 100%;
+}
+
+.container > div {
+  width: 100%;
+}
+
+.Pixso-canvas-0_1 > div {
+  width: 100%;
+}
+
+html {
+  width: 100%;
+  height: 100%;
+}
+
+body { 
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background-color: white;
+}
+    
+span {
+  word-break: break-word;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+}
+
+.scroll-container {
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+}
+
+.Pixso-canvas-0_1 {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-frame-19_3 {
+  width: 100%;
+  height: 1080px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.Pixso-frame-19_4 {
+  width: 1900px;
+  height: 29px;
+  overflow: hidden;
+  position: absolute;
+  left: 0px;
+  top: 1px;
+  background-color: rgba(20, 16, 16, 1);
+}
+
+.Pixso-paragraph-19_5 {
+  font-size: 20px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(255, 255, 255, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 1682px;
+  top: 3px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-paragraph-19_6 {
+  font-size: 20px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(255, 255, 255, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 120px;
+  top: 3px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-text-19_7 {
+  font-size: 12px;
+  font-family: "Oswald-Regular";
+  font-weight: Regular;
+  color: rgba(255, 255, 255, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 167px;
+  top: 6px;
+  white-space: nowrap;
+  flex-grow: 0;
+}
+
+.Pixso-paragraph-19_7_0 {
+  line-height: 17.784000396728516px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-19_8 {
+  font-size: 20px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(255, 255, 255, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 223px;
+  top: 2.999998092651367px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-paragraph-19_9 {
+  font-size: 20px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(192, 186, 34, 1);
+  width: 113px;
+  height: 19px;
+  position: absolute;
+  left: 7px;
+  top: 4px;
+}
+
+.Pixso-frame-19_10 {
+  width: 429px;
+  height: 666px;
+  overflow: hidden;
+  position: absolute;
+  left: 1px;
+  top: 29px;
+  background-color: rgba(192, 186, 34, 1);
+}
+
+.Pixso-rectangle-19_11 {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  left: 1867px;
+  top: 1px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url(иконка.png);
+}
+
+.Pixso-frame-19_12 {
+  width: 1900px;
+  height: 1006px;
+  overflow: hidden;
+  position: absolute;
+  left: 0px;
+  top: 30px;
+  background-color: rgba(192, 186, 34, 1);
+}
+
+.Pixso-rectangle-19_13 {
+  width: 150px;
+  height: 150px;
+  position: absolute;
+  left: 87.0001220703125px;
+  top: 14px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url(иконка.png);
+}
+
+.Pixso-paragraph-19_14 {
+  font-size: 24px;
+  font-family: "Inter-Light";
+  font-weight: 300;
+  text-align: center;
+  color: rgba(0, 0, 0, 0.46000000834465027);
+  width: 264px;
+  height: 20px;
+  position: absolute;
+  left: 30.0001220703125px;
+  top: 215px;
+}
+
+.Pixso-paragraph-19_15 {
+  font-size: 24px;
+  font-family: "Nova Square-Book";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 1);
+  width: 245px;
+  height: 32px;
+  position: absolute;
+  left: 51px;
+  top: 183px;
+}
+
+.Pixso-rectangle-19_134 {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  left: 647px;
+  top: 961.9999389648438px;
+  background-color: rgba(85, 85, 85, 1);
+}
+
+.Pixso-rectangle-19_135 {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  left: 1112px;
+  top: 962px;
+  background-color: rgba(181, 9, 9, 1);
+  background-image: linear-gradient(90deg, rgba(28, 137, 14, 1) 0%, rgba(28, 137, 14, 1) 100%);
+}
+
+.Pixso-paragraph-19_136 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  text-align: center;
+  color: rgba(47, 47, 47, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 674px;
+  top: 959px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-paragraph-19_137 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  text-align: center;
+  color: rgba(47, 47, 47, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 917px;
+  top: 959px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-rectangle-19_138 {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background-color: rgba(196, 196, 196, 1);
+}
+
+.stroke-wrapper-19_138 {
+  position: absolute;
+  left: 749px;
+  top: 934px;
+  width: 25px;
+  height: 25px;
+}
+
+.stroke-19_138 {
+  position: absolute;
+  inset: 0px;
+  border-radius: 0px 0px 0px 0px;
+  pointer-events: none;
+  border-width: 1px 1px 1px 1px;
+  border-style: solid;
+  box-sizing: border-box;
+  border-color: rgba(178, 8, 8, 1);
+}
+
+.Pixso-paragraph-19_139 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  text-align: center;
+  color: rgba(47, 47, 47, 1);
+  width: 184px;
+  height: auto;
+  position: absolute;
+  left: 776px;
+  top: 932px;
+}
+
+.Pixso-paragraph-19_140 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  text-align: center;
+  color: rgba(47, 47, 47, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 1139px;
+  top: 959px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-rectangle-19_141 {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  left: 961px;
+  top: 936px;
+  background-color: rgba(0, 0, 0, 1);
+}
+
+.Pixso-paragraph-19_142 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  text-align: center;
+  color: rgba(47, 47, 47, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 988px;
+  top: 932px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-rectangle-19_143 {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  left: 886px;
+  top: 962px;
+  background-color: rgba(181, 9, 9, 1);
+  background-image: linear-gradient(90deg, rgba(181, 9, 9, 1) 0%, rgba(181, 9, 9, 1) 100%);
+}
+
+.Pixso-paragraph-19_145 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 1214px;
+  top: 689px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-paragraph-19_146 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 1214px;
+  top: 739px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-paragraph-19_147 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 1214px;
+  top: 789px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-paragraph-19_155 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 865px;
+  top: 648px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-paragraph-19_38 {
+  font-size: 40px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 826px;
+  top: 252px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-text-19_50 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: Regular;
+  color: rgba(0, 0, 0, 1);
+  width: 395px;
+  height: 57px;
+  position: absolute;
+  left: 927px;
+  top: 446px;
+}
+
+.Pixso-paragraph-19_50_0 {
+  line-height: 30.25568199157715px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_50_0_1 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 1);
+  white-space: pre-wrap;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_50_0_2 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(181, 9, 9, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-19_53 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 1);
+  white-space: pre-wrap;
+  width: 149px;
+  height: 67px;
+  position: absolute;
+  left: 664px;
+  top: 436px;
+}
+
+.Pixso-vector-19_42 {
+  width: 108px;
+  height: 1px;
+  background-image: url("красная\ линия.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 1172px;
+  top: 436px;
+}
+
+.Pixso-vector-19_158 {
+  width: 108px;
+  height: 1px;
+  background-image: url("красная\ линия.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 1172px;
+  top: 475px;
+}
+
+.Pixso-text-19_49 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: Regular;
+  color: rgba(0, 0, 0, 1);
+  width: 680px;
+  height: 51px;
+  position: absolute;
+  left: 664px;
+  top: 405px;
+}
+
+.Pixso-paragraph-19_49_0 {
+  line-height: 30.25568199157715px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_49_0_1 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 1);
+  white-space: pre-wrap;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_49_0_2 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(181, 9, 9, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-text-19_44 {
+  font-size: 25px;
+  font-family: "Oswald-Regular";
+  font-weight: Regular;
+  color: rgba(137, 135, 94, 1);
+  width: 719px;
+  height: 57px;
+  position: absolute;
+  left: 663px;
+  top: 363px;
+}
+
+.Pixso-paragraph-19_44_0 {
+  line-height: 37.04999923706055px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_44_0_1 {
+  font-size: 25px;
+  font-family: "Nova Square-Book";
+  font-weight: 400;
+  color: rgba(47, 47, 47, 1);
+  white-space: pre-wrap;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_44_0_2 {
+  font-size: 25px;
+  font-family: "Nova Square-Book";
+  font-weight: 400;
+  color: rgba(28, 137, 14, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_44_0_3 {
+  font-size: 25px;
+  font-family: "Nova Square-Book";
+  font-weight: 400;
+  color: rgba(47, 47, 47, 1);
+  white-space: pre-wrap;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_44_0_4 {
+  font-size: 25px;
+  font-family: "Oswald-Regular";
+  font-weight: 400;
+  color: rgba(137, 135, 94, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-19_41 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.5);
+  white-space: pre-wrap;
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 664px;
+  top: 333px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-group-19_156 {
+  width: 637px;
+  height: 91px;
+  position: absolute;
+  left: 664px;
+  top: 503px;
+}
+
+.Pixso-paragraph-19_51 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.5);
+  white-space: pre-wrap;
+  width: 380.9056701660156px;
+  height: 76.18605041503906px;
+  position: absolute;
+  left: 256.0943298339844px;
+  top: 14.813953399658203px;
+}
+
+.Pixso-text-19_52 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: Regular;
+  color: rgba(0, 0, 0, 0.5);
+  width: 202.6226348876953px;
+  height: 53.965118408203125px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+
+.Pixso-paragraph-19_52_0 {
+  line-height: 30.25568199157715px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_52_0_1 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.5);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-19_52_1 {
+  line-height: 30.25568199157715px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_52_1_1 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.5);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-rectangle-19_159 {
+  width: 400px;
+  height: 243.83563232421875px;
+  position: absolute;
+  left: 786px;
+  top: 685px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url(календарь.png);
+}
+
+.Pixso-rectangle-19_151 {
+  width: 208px;
+  height: 51px;
+  position: absolute;
+  left: 1205px;
+  top: 845px;
+  border-radius: 2px 2px 2px 2px;
+  background-color: rgba(20, 16, 16, 1);
+}
+
+.Pixso-paragraph-19_152 {
+  font-size: 25px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(172, 167, 33, 1);
+  width: 134px;
+  height: 33px;
+  position: absolute;
+  left: 1259px;
+  top: 854px;
+}
+
+.Pixso-frame-19_32 {
+  width: 1900px;
+  height: 44px;
+  overflow: hidden;
+  position: absolute;
+  left: 0px;
+  top: 1036px;
+  background-color: rgba(20, 16, 16, 1);
+}
+
+.Pixso-paragraph-19_33 {
+  font-size: 18px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(255, 255, 255, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 13px;
+  top: 9px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+.Pixso-paragraph-19_34 {
+  font-size: 20px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(255, 255, 255, 1);
+  width: auto;
+  height: auto;
+  position: absolute;
+  left: 1742px;
+  top: 8px;
+  white-space: pre;
+  flex-grow: 0;
+}
+
+
+  </style>
+</head>
+<body>
+<div class="scroll-container">
+  <div id="0_1" class="Pixso-canvas-0_1">
+    <div id="19_3" class="Pixso-frame-19_3">
+      <div id="19_4" class="Pixso-frame-19_4">
+        <p id="19_5" class="Pixso-paragraph-19_5">Личный кабинет</p>
+        <p id="19_6" class="Pixso-paragraph-19_6">Главная</p>
+        <div id="19_7" class="Pixso-text-19_7">
+          <p id="19_7_0" class="Pixso-paragraph-19_7_0">&nbsp;</p>
+        </div>
+        <p id="19_8" class="Pixso-paragraph-19_8">Контакты</p>
+        <p id="19_9" class="Pixso-paragraph-19_9">KeyBoot</p>
+        <div id="19_10" class="Pixso-frame-19_10"></div>
+        <div id="19_11" class="Pixso-rectangle-19_11"></div>
+      </div>
+      <div id="19_12" class="Pixso-frame-19_12">
+        <div id="19_13" class="Pixso-rectangle-19_13"></div>
+        <p id="19_14" class="Pixso-paragraph-19_14">Изменить профиль</p>
+        <p id="19_15" class="Pixso-paragraph-19_15">Имя пользователя</p>
+        <div id="19_134" class="Pixso-rectangle-19_134"></div>
+        <div id="19_135" class="Pixso-rectangle-19_135"></div>
+        <p id="19_136" class="Pixso-paragraph-19_136">Прошедшие дни</p>
+        <p id="19_137" class="Pixso-paragraph-19_137">Заказ в работе</p>
+        <div id="19_138" class="stroke-wrapper-19_138">
+          <div class="Pixso-rectangle-19_138"></div>
+          <div class="stroke-19_138"></div>
+        </div>
+        <p id="19_139" class="Pixso-paragraph-19_139">Текущий день</p>
+        <p id="19_140" class="Pixso-paragraph-19_140">Заказ готов</p>
+        <div id="19_141" class="Pixso-rectangle-19_141"></div>
+        <p id="19_142" class="Pixso-paragraph-19_142">Занятые дни</p>
+        <div id="19_143" class="Pixso-rectangle-19_143"></div>
+        <p id="19_145" class="Pixso-paragraph-19_145">Выберите вид услуги</p>
+        <p id="19_146" class="Pixso-paragraph-19_146">Выберите тип проблемы</p>
+        <p id="19_147" class="Pixso-paragraph-19_147">Выберите день</p>
+        <p id="19_155" class="Pixso-paragraph-19_155">Календарь заказов</p>
+        <p id="19_38" class="Pixso-paragraph-19_38">Заявки и заказы</p>
+        <div id="19_50" class="Pixso-text-19_50">
+          <p id="19_50_0" class="Pixso-paragraph-19_50_0">
+<span id="19_50_0_1" class="Pixso-span-19_50_0_1">11 мая                      </span><span id="19_50_0_2" class="Pixso-span-19_50_0_2">В работе</span></p>
+        </div>
+        <p id="19_53" class="Pixso-paragraph-19_53">Домофонный ключ №5   </p>
+        <div id="19_42" class="Pixso-vector-19_42"></div>
+        <div id="19_158" class="Pixso-vector-19_158"></div>
+        <div id="19_49" class="Pixso-text-19_49">
+          <p id="19_49_0" class="Pixso-paragraph-19_49_0">
+<span id="19_49_0_1" class="Pixso-span-19_49_0_1">Ключ №2                     11 мая                    </span><span id="19_49_0_2" class="Pixso-span-19_49_0_2">В работе</span></p>
+        </div>
+        <div id="19_44" class="Pixso-text-19_44">
+          <p id="19_44_0" class="Pixso-paragraph-19_44_0">
+<span id="19_44_0_1" class="Pixso-span-19_44_0_1">Кеды №7                      7 мая                         </span><span id="19_44_0_2" class="Pixso-span-19_44_0_2">Готово</span><span id="19_44_0_3" class="Pixso-span-19_44_0_3">   </span><span id="19_44_0_4" class="Pixso-span-19_44_0_4"> </span></p>
+        </div>
+        <p id="19_41" class="Pixso-paragraph-19_41">Заказ                             Дата                           Статус</p>
+        <div id="19_156" class="Pixso-group-19_156">
+          <p id="19_51" class="Pixso-paragraph-19_51">10 апреля                  Выдано</p>
+          <div id="19_52" class="Pixso-text-19_52">
+            <p id="19_52_0" class="Pixso-paragraph-19_52_0">
+<span id="19_52_0_1" class="Pixso-span-19_52_0_1">Ключ автомобильный</span></p>
+            <p id="19_52_1" class="Pixso-paragraph-19_52_1">
+<span id="19_52_1_1" class="Pixso-span-19_52_1_1">№7</span></p>
+          </div>
+        </div>
+        <div id="19_159" class="Pixso-rectangle-19_159"></div>
+        <div id="19_151" class="Pixso-rectangle-19_151"></div>
+        <p id="19_152" class="Pixso-paragraph-19_152">Заказать</p>
+        <div id="19_160" class="Pixso-vector-19_160"></div>
+        <div id="19_161" class="Pixso-vector-19_161"></div>
+        <div id="19_162" class="Pixso-vector-19_162"></div>
+      </div>
+      <div id="19_32" class="Pixso-frame-19_32">
+        <p id="19_33" class="Pixso-paragraph-19_33">г. Москва ул. Примерная 10</p>
+        <p id="19_34" class="Pixso-paragraph-19_34">©KeyBoot 2026</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script>
+
+</script>
+
+</body>
+</html>
